@@ -79,7 +79,7 @@ to
 _
 
 ## Public commands
-Python commands usable with UVPin_Global module.
+Python commands usable with Local_MotionTrail module.
 \
 \
 **Load()**\
