@@ -3,7 +3,7 @@
 Welcome to the wiki!
 
 ## Basics
-Local MotionTrail is a side tool for animators to generate motions trails traced from the point of view of a defined camera and based on locators only to still visible while hiding curve controllers.
+Local MotionTrail is a side tool for animators to generate motions trails traced from the point of view of a defined camera. It is based on locators only to stay visible while hiding curve controllers.
 
 \______________________
 
