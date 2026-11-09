@@ -209,7 +209,7 @@ Print data from each global window instances.\
 `Print_Data( self_idx=None )`
 
 **<u>Parameters:</u>**\
-**'self_idx' (int):** class object index in global_win_instances.
+**'self_idx' (None/int):** If None, print for every instances else the instance at called index.
 
 ___
 
