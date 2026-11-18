@@ -213,4 +213,15 @@ Print data from each global window instances.\
 
 ___
 
+**InView (Experimental)**\
+Set in view only value for system.\
+`InView( self_idx:int, state:bool )`
+
+**<u>Parameters:</u>**\
+**'self_idx' (int):** class object index in global_win_instances.
+
+**'state' (bool):** Attribute value.
+
+___
+
 Thank you for reading the wiki, feedback and issue report are greatly welcomed. Hopefully this tool can be useful to you
