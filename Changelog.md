@@ -6,7 +6,7 @@
 * Fix of the logic when the target turns static for at least one frame:\
 -Pool elements will correctly disappear by step until the target moves back instead of staying visible.\
 -New pool elements also now get created when needed instead of by default.
-* Fix of an issue with the pool increasing it's actual elements size by one.
+* Fix of an issue with the pool that add one element over it's size.
 
 ### New feature:
 * Add of 'In-view only' feature (**Experimental!**). To enable via [public command InView()](https://github.com/JulienRogar/Local-MotionTrail/wiki#public-commands)\
